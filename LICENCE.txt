@@ -1,0 +1,43 @@
+Frogmouth Log licence
+Copyright (c) 2026 Khalm Coast Labs. All rights reserved.
+Last updated: 22 December 2026
+
+By installing or using Frogmouth Log you agree to this licence. If you don't agree, don't use it.
+
+1. What you can do
+   Frogmouth Log is free. You can install and use it on as many PCs as you like, at home or
+   at work. Everything you make with it (recordings, transcripts) is yours.
+
+2. What you can't do
+   Please don't sell Frogmouth Log, offer your own copy of it for download, or pass it off as
+   your own. Share the official download page instead: https://khalmcoastlabs.com/frogmouthlog/
+   You can't change or take apart Frogmouth Log's own code, except where the law allows it, or
+   as needed to replace or debug the LGPL parts listed in THIRD-PARTY-NOTICES.txt.
+
+3. Other people's software
+   Frogmouth Log includes software made by others. Each part has its own licence, printed in
+   THIRD-PARTY-NOTICES.txt. For those parts, their licences apply instead of this one.
+
+4. Recording people
+   Laws about recording conversations differ between states and countries. You're responsible
+   for following them, and for telling people they're being recorded where you need to.
+
+5. No promises
+   Frogmouth Log is provided "as is". We work hard to keep recordings safe, but we can't promise
+   it will never fail, or that transcripts are accurate. Check anything important, and keep
+   your own copies of recordings that matter.
+
+6. Our responsibility
+   As far as the law allows, Khalm Coast Labs isn't liable for loss that comes from using
+   Frogmouth Log, including lost recordings or data.
+   Nothing in this licence takes away rights you have under the Australian Consumer Law, or
+   any other law, that can't be excluded.
+
+7. Ending
+   You can stop at any time by uninstalling Frogmouth Log. Your recordings and transcripts stay
+   on your PC. This licence ends if you break it.
+
+8. Law
+   The laws of Queensland, Australia apply to this licence.
+
+Questions: support@khalmcoastlabs.com
